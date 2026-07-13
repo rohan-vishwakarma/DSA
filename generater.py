@@ -7,4 +7,6 @@ def generater_2():
     yield from generater_1()
     yield 4
 
+
+
 print(list(generater_2()))
