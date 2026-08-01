@@ -5,7 +5,6 @@ class GrandFather:
     def get_gf_name(self):
         return self.__name
 
-
 class Father(GrandFather):
     def __init__(self, name, grand_father_name):
         self.__name = name

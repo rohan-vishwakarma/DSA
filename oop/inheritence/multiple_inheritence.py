@@ -26,3 +26,30 @@ class Car(Engine, Mechanism):
 n = Car("250 Horse Power", "simple mechanism")
 
 print(n)
+
+
+class A:
+
+    def show(self):
+        return "A"
+
+
+class B:
+
+    def show(self):
+        return "B"
+
+
+class C(A, B):
+
+    def parent(self):
+        return "C"
+
+
+print(f"Method resolution order : {C.__mro__}")
+
+obj1 = C()
+
+print("1:", obj1.parent())
+
+print(obj1.show())

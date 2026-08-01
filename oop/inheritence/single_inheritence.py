@@ -16,13 +16,20 @@ class Car(Engine):
 
 
 car = Car("maruti suzuki", "420 horse power")
-carname = car.getCarName()
-engine  = car.getName()
 
 
-a = lambda x: x * x
+class Animal:
+    def __init__(self, name):
+        self.name = name
 
-print(a(12))
+    def info(self):
+        print("Animal name:", self.name)
 
 
-print(range(1))
+class Dog(Animal):
+    pass
+
+
+d = Dog("Buddy")
+
+d.info()      # Inherited method
